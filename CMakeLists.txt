@@ -20,4 +20,9 @@ cs_add_executable(pci_general_ros_node src/pci_general_ros_node.cpp)
 target_link_libraries(pci_general_ros_node ${PROJECT_NAME})
 
 cs_install()
+
+install(DIRECTORY config/
+  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/config
+)
+
 cs_export(LIBRARIES)
